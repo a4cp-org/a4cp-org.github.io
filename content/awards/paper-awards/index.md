@@ -29,6 +29,10 @@ draft: false
 
 * **Best Paper**: Mathew J. McIlree and Ciaran McCreesh. [Proof Logging for Smart Extensional Constraints](https://doi.org/10.4230/LIPIcs.CP.2023.26)
 * **Best Application Track Paper**: Matthias Klapperstueck, Frits De Nijs, Ilankaikone Senthooran, Jack Lee-Kopij, Maria Garcia De La Banda and Michael Wybrow. [Exploring Hydrogen Supply/Demand Networks: Modeller and Domain Expert views](https://doi.org/10.4230/LIPIcs.CP.2023.21)
+* **Distinguished Papers**:
+  * Carla Juvin, Emmanuel Hebrard, Laurent Houssin, Pierre Lopez. [An Efficient Constraint Programming Approach for Scheduling Interruptible Tasks Requiring Disjoint Disjunctive Resources](https://doi.org/10.4230/LIPIcs.CP.2023.19)
+  * Tom Marty, Tristan François, Pierre Tessier, Louis Gautier, Louis-Martin Rousseau,  Quentin Cappart. [Learning a Generic Value-Selection Heuristic Inside a Generic Constraint Programming Solver](https://doi.org/10.4230/LIPIcs.CP.2023.25)
+  * Andreas Plank, Sibylle Möhle, Martina Seidl. [Enumerative Level-2 Solution Counting for Quantified Boolean Formulas](https://doi.org/10.4230/LIPIcs.CP.2023.49)
 
 ### CP 2022
 
