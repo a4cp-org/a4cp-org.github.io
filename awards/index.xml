@@ -82,6 +82,13 @@
 &lt;ul>
 &lt;li>&lt;strong>Best Paper&lt;/strong>: Mathew J. McIlree and Ciaran McCreesh. &lt;a href="https://doi.org/10.4230/LIPIcs.CP.2023.26">Proof Logging for Smart Extensional Constraints&lt;/a>&lt;/li>
 &lt;li>&lt;strong>Best Application Track Paper&lt;/strong>: Matthias Klapperstueck, Frits De Nijs, Ilankaikone Senthooran, Jack Lee-Kopij, Maria Garcia De La Banda and Michael Wybrow. &lt;a href="https://doi.org/10.4230/LIPIcs.CP.2023.21">Exploring Hydrogen Supply/Demand Networks: Modeller and Domain Expert views&lt;/a>&lt;/li>
+&lt;li>&lt;strong>Distinguished Papers&lt;/strong>:
+&lt;ul>
+&lt;li>Carla Juvin, Emmanuel Hebrard, Laurent Houssin, Pierre Lopez. &lt;a href="https://doi.org/10.4230/LIPIcs.CP.2023.19">An Efficient Constraint Programming Approach for Scheduling Interruptible Tasks Requiring Disjoint Disjunctive Resources&lt;/a>&lt;/li>
+&lt;li>Tom Marty, Tristan François, Pierre Tessier, Louis Gautier, Louis-Martin Rousseau, Quentin Cappart. &lt;a href="https://doi.org/10.4230/LIPIcs.CP.2023.25">Learning a Generic Value-Selection Heuristic Inside a Generic Constraint Programming Solver&lt;/a>&lt;/li>
+&lt;li>Andreas Plank, Sibylle Möhle, Martina Seidl. &lt;a href="https://doi.org/10.4230/LIPIcs.CP.2023.49">Enumerative Level-2 Solution Counting for Quantified Boolean Formulas&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;/li>
 &lt;/ul>
 &lt;h3 id="cp-2022">CP 2022&lt;/h3>
 &lt;ul>
