@@ -18,8 +18,4 @@ ACP membership is tied to CP conference and Summer School registrations, for thr
 
 ## Upcoming Events
 
-**2026 ACP Summer School** — The 2026 ACP Summer School, will take place in Changchun, China, August 24-28 2026! More info on the [website](https://school.a4cp.org/summer2026/)!
-
-## Calls
-
-**Call for bid for the 2027 ACP Summer School** — The call for bid is currently open! The Association for Constraint Programming invites proposals for organizing the ACP Summer School on Constraint Programming in 2027. Members of the CP community who are interested in organizing the 2027 Summer School should send a proposal to helene.verhaeghe@uclouvain.be by the 31st of August 2026, covering: topic, location, dates, organizers, tentative list of speakers, provisional budget.
+**2027 ACP Summer School** — The 2027 ACP Summer School on *Human-Centered Constraint Solving* will take place in Thessaloniki, Greece, June 7–11, 2027! More info on the [website](https://school.a4cp.org/summer2027/)!

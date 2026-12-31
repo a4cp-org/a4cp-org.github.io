@@ -12,6 +12,7 @@ The list of previous ACP summer schools is as follows:
 
 | Year | Month | Venue | More Information |
 |------|-------|-------|------------------|
+| 2027 | June | Thessaloniki, Greece | [web](https://school.a4cp.org/summer2027/) |
 | 2026 | August | Changchun, China | [web](https://school.a4cp.org/summer2026/) |
 | 2025 | August | Benin, Africa | [web](https://school.a4cp.org/summer2025/) |
 | 2024 | March | Aussois, France | [web](https://school.a4cp.org/winter2024/) |
