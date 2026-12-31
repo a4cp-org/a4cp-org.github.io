@@ -6,7 +6,7 @@ draft: false
 
 ## Next CP conference
 
-*(To be announced)*
+* **CP2027**: The 33rd International Conference on Principles and Practice of Constraint Programming, August 16–20, 2027, Changchun, China. [website](https://a4cp.org/cp2027/)
 
 ## Past CP conferences
 
