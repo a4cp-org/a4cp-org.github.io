@@ -20,4 +20,4 @@ ACP membership is tied to CP conference and Summer School registrations, for thr
 
 **2027 ACP Summer School** — The 2027 ACP Summer School on *Human-Centered Constraint Solving* will take place in Thessaloniki, Greece, June 7–11, 2027! More info on the [website](https://school.a4cp.org/summer2027/)!
 
-**CP2027** — The 33rd International Conference on Principles and Practice of Constraint Programming, August 16–20, 2027 (workshops on August 16, main conference on August 17–20), Changchun, China. More information on the [website](https://a4cp.org/cp2027/).
+**CP2027** — The 33rd International Conference on Principles and Practice of Constraint Programming, August 16–20, 2027 (workshops on August 16, main conference on August 17–20), Changchun, China.
